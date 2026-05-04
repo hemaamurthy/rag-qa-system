@@ -1,0 +1,9 @@
+venv/
+chroma_data/
+uploads/
+.env
+__pycache__/
+*.pyc
+*.pyd
+chroma.log
+.streamlit/
